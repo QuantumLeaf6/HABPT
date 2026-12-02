@@ -17,7 +17,7 @@ from util.preprocess import mean, std, preprocess_input_function
 
 import settings_CUB
 def run_code():
-    print('*************************************************************************')
+    print('************************************************************************')
     parser = argparse.ArgumentParser()
     parser.add_argument('-gpuid', type=str, default='0')
     parser.add_argument('-arch', type=str, default='vgg19')
